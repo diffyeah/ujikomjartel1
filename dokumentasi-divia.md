@@ -1,0 +1,1 @@
+Langkah-langkah ujikom 1
